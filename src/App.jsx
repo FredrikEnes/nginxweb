@@ -1,4 +1,5 @@
 import { Route, Switch } from "wouter";
+import { Analytics } from "@vercel/analytics/react";
 import "./App.css";
 import Footer from "./components/Footer.jsx";
 import Navbar from "./components/Navbar.jsx";
@@ -18,6 +19,7 @@ function App() {
         </Switch>
       </main>
       <Footer />
+      <Analytics />
     </div>
   );
 }
